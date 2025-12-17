@@ -1,0 +1,172 @@
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+
+body {
+  font-family: 'Segoe UI', sans-serif;
+  color: #333;
+  line-height: 1.6;
+}
+
+.navbar {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  background: #2c2e49;
+  color: white;
+  
+}
+
+.logo img {
+  width: 50px;
+  height: 50px;
+}
+
+.navbar nav a {
+  color: white;
+  margin-left: 20px;
+  text-decoration: none;
+}
+
+.navbar nav a:hover {
+  text-decoration: underline;
+}
+
+.hero {
+  background: url(images/Coffee\ Cup.webp);
+  background-position: center;
+  color: white;
+  text-align: center;
+  padding: 120px 20px;
+}
+
+.hero h1 {
+  font-size: 3rem;
+  margin-bottom: 10px;
+  color: white;
+}
+
+.hero p {
+  font-size: 1.2rem;
+   color: white;
+}
+
+.about {
+  background: #f4e9dc;
+  padding: 60px 20px;
+  text-align: center;
+}
+
+.about h2 {
+  font-size: 2rem;
+  margin-bottom: 20px;
+}
+
+.about p {
+  max-width: 600px;
+  margin: 0 auto 30px;
+}
+
+.about-images {
+  display: flex;
+  justify-content: center;
+  gap: 15px;
+  flex-wrap: wrap;
+}
+
+.about-images img {
+  width: 150px;
+  height: 150px;
+  object-fit: cover;
+  border-radius: 8px;
+}
+
+.menu {
+  background: #2c2e49;
+  color: white;
+  padding: 60px 20px;
+  text-align: center;
+}
+
+.menu h2 {
+  font-size: 2rem;
+  margin-bottom: 20px;
+}
+
+.menu p {
+  max-width: 600px;
+  margin: 0 auto 30px;
+}
+
+.menu-items {
+  display: flex;
+  justify-content: center;
+  gap: 60px;
+  flex-wrap: wrap;
+  text-align: center;
+}
+
+.menu-items h3 {
+  font-size: 1.2rem;
+  margin-bottom: 10px;
+  border-bottom: 1px solid white;
+  padding-bottom: 5px;
+}
+
+.menu-items ul {
+  list-style: none;
+  padding-left: 0;
+}
+
+.menu-items li {
+  margin-bottom: 8px;
+}
+
+.Drinks img {
+  width: 450px;
+  height: 300px;
+}
+
+.Food img {
+  width: 450px;
+  height: 300px;
+}
+
+.location {
+  background: #f4e9dc;
+  padding: 60px 20px;
+  text-align: center;
+}
+
+.location-container {
+  display: flex;
+  justify-content: center;
+  align-items: start;
+  gap: 40px;
+  flex-wrap: wrap;
+  margin-top: 30px;
+}
+
+.map img {
+  width: 100%;
+  max-width: 400px;
+  height: auto;
+}
+
+.hours {
+  text-align: left;
+}
+
+.hours h3 {
+  margin-bottom: 10px;
+}
+
+footer {
+  background: #2c2e49;
+  color: white;
+  text-align: center;
+  padding: 20px;
+  font-size: 0.9rem;
+}
